@@ -1,0 +1,1 @@
+import Sidebar from'../../components/Sidebar';import Header from'../../components/Header';export default function P(){return(<div className='flex'><Sidebar/><div className='flex-1'><Header/><div className='p-6'><h2 className='text-2xl mb-4'>Upload Bills</h2><div className='bg-white p-10 rounded shadow text-center'>Module UI Ready</div></div></div></div>)}
